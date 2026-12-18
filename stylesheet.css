@@ -99,7 +99,8 @@ strong { color: var(--ink); font-weight: 600; }
 [data-chip="1"] { color: var(--chip-ink-1); background-color: var(--chip-1); }
 [data-chip="2"] { color: var(--chip-ink-2); background-color: var(--chip-2); }
 .is-swapping { transition: --paper 320ms ease, --ink 320ms ease, --ink-2 320ms ease, --ink-3 320ms ease, --wash 320ms ease, --accent 320ms ease, --tone 320ms ease, --mark 320ms ease, --chip-0 320ms ease, --chip-1 320ms ease, --chip-2 320ms ease, --chip-ink-0 320ms ease, --chip-ink-1 320ms ease, --chip-ink-2 320ms ease; }
-a:not(.preview-card) :is(.wash-phrase, mark) { padding: 0; color: inherit; background: none; }
+a:not(.preview-card, .preview-link) :is(.wash-phrase, mark) { padding: 0; color: inherit; background: none; }
+.preview-link .wash-phrase { white-space: nowrap; }
 .is-tinting :is(.wash-phrase, mark) { transition: background-color 500ms ease calc(var(--order, 0) * 40ms); }
 
 :is(a, button) { touch-action: manipulation; }
